@@ -399,7 +399,7 @@ body {
 
 }
 
-@media (max-width: 425px) {
+@media (max-width: 768px) {
 
     .hero {
         padding-top: 100px;

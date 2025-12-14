@@ -27,6 +27,7 @@ window.addEventListener("DOMContentLoaded", () => {
         thumb.src = img;
         thumb.className = "thumb";
         thumb.dataset.index = i;
+        thumb.setAttribute("loading", "lazy");
 
         thumb.addEventListener("click", () => updateSlide(i));
         thumbnailRow.appendChild(thumb);
